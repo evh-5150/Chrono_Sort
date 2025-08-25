@@ -1,5 +1,3 @@
-# organize_files_mac.py
-
 import os
 import datetime
 import shutil
